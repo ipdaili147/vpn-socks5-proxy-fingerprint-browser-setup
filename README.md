@@ -45,3 +45,9 @@
 </p>
 
 当您按照正确格式进行输入点击代理检测出现下方绿色信息，并且显示ip跟您购买的出口ip一致，那就是配置成功了
+
+### 相关推荐
+
+了解更多关于 vpn配置/代理IP设置等，如 安卓手机、苹果手机、v2rayN 等操作，可以看下面这篇文档：
+
+[https://ipdaili147.github.io/proxy-docs/#/](https://ipdaili147.github.io/proxy-docs/#/)
